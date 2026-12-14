@@ -33,7 +33,7 @@ redirect_from:
 }
 
 
-.venue-submission {
+.venue-underreivew {
   color: #ffffff;
   background-color: #d3ab8b;
 }
@@ -297,18 +297,22 @@ My research focuses on <b>efficient and adaptive machine learning</b>, with a pa
 (* Corresponding authors; # Equal contribution)
 
 
+- <span class="pub-title">Machine Unlearning via Weight Space Programming </span><br>
+  Zeli Liu#, **Jiancheng Zhang**#, Yingdan Shi, Bowen Zuo, Cong Liu, Yinglun Zhu\*<br>
+  <span class="venue-short venue-underreivew">Under review</span> 
+
 - <span class="pub-title"> Towards Multimodal Generative Active Learning: Efficient Learning via Uncertainty Dynamics </span><br>
   **Jiancheng Zhang**, Zeli Liu, Bowen Zuo, Cong Liu, Yinglun Zhu\*<br>
-  <span class="venue-short venue-submission">In submission</span> 
+  <span class="venue-short venue-underreivew">Under review</span> 
 
 - <span class="pub-title"> Balancing Quality and Coverage in Diffusion Language Models with Adaptive Risk Portfolios </span><br>
   Bowen Zuo, Yue Yu, **Jiancheng Zhang**, Zeli Liu, Lei Zhao, Bohao Qu, Cong Liu, David J. Crandall, Yinglun Zhu\*<br>
-  <span class="venue-short venue-submission">In submission</span> 
+  <span class="venue-short venue-underreivew">Under review</span> 
 
 
 - <span class="pub-title"> Active Testing of Large Language Models via Approximate Neyman Allocation </span> <br>
   Zeli Liu, **Jiancheng Zhang**, Cong Liu, Yinglun Zhu\*<br>
-  <span class="venue-short venue-submission">In submission</span> [<a href="https://arxiv.org/pdf/2605.10075v1">arXiv</a>]
+  <span class="venue-short venue-underreivew">Under review</span> [<a href="https://arxiv.org/pdf/2605.10075v1">arXiv</a>]
 
 
 - <span class="pub-title"> Active Learning with Foundation Model Priors: Efficient Learning under Class Imbalance </span><br>
@@ -328,7 +332,7 @@ Yinglun Zhu\*, **Jiancheng Zhang**, Fuzhi Tang<br>
 <span class="venue-short venue-iclr">ICLR 2026</span> <span class="venue-full">International Conference on Learning Representations</span> [<a href="https://openreview.net/attachment?id=wWxdT6LB2D&name=pdf">Paper</a>]
 
 - <span class="pub-title"> Reconstructing Noisy Gene Regulation Dynamics Using Extrinsic-Noise-Driven Neural Stochastic Differential Equations </span><br>
-**Jiancheng Zhang**, Xiangting Li#, Xiaolu Guo#, Zhaoyi You, Lucas Böttcher, Alex Mogilner, Alexander Hoffmann, Tom Chou\*, Mingtao Xia\*<br>
+**Jiancheng Zhang**#, Xiangting Li#, Xiaolu Guo#, Zhaoyi You, Lucas Böttcher, Alex Mogilner, Alexander Hoffmann, Tom Chou\*, Mingtao Xia\*<br>
 <span class="venue-short venue-plos">PLOS CB 2025</span> <span class="venue-full">PLOS Computational Biology</span> [<a href="https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1013462">Paper</a>]
 
 - <span class="pub-title"> Knowledge Distillation In Medical Data Mining: A Survey </span><br>
@@ -358,7 +362,7 @@ Hefeng Meng, Zhiqiang Lin, Fan Yang, **Jiancheng Zhang**, Wei He, Yonghui Xu\*, 
 - Transactions on Pattern Analysis and Machine Intelligence (TPAMI), 2026
 - Transactions on Machine Learning Research (TMLR), 2026
 
-<span class='anchor' id='-Talks'></span>
+<!-- <span class='anchor' id='-Talks'></span> -->
 
 <!-- # Talks
 
